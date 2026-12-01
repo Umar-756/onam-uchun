@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>💖 Onam Uchun – Sevgi Sahifasi</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="index.css">
+    
+  
+</head>
+<body>
+
+<div id="hearts-bg"></div>
+<div id="confetti-container"></div>
+
+<nav>
+  <a href="#hero">🏠 Bosh</a>
+  <a href="#messages">💌 Mexir</a>
+  <a href="#envelope-section">✉️ Konvert</a>
+  <a href="#game">🎮 O'yin</a>
+  <a href="#poem">📜 She'r</a>
+</nav>
+
+<section id="hero">
+  <span class="hero-emoji">👩‍👦</span>
+  <h1>Onam, Siz Mening Dunyomsiz!</h1>
+  <p>💖 Sizni juda yaxshi koraman, onajonim! Ushbu sahifa faqat Siz uchun yaratildi 💖</p>
+</section>
+
+<section id="messages">
+  <h2 class="section-title">💝 Shirindan-Shirin So'zlar</h2>
+  <div class="cards-grid" id="cards-container"></div>
+</section>
+
+<section id="envelope-section">
+  <h2 class="section-title">✉️ Maxfiy Konvert – Bosing!</h2>
+  <div class="envelope-wrap">
+    <div class="envelope" id="envelope" onclick="toggleEnvelope()">
+      <div class="env-body"></div>
+      <div class="env-left"></div>
+      <div class="env-right"></div>
+      <div class="env-bottom"></div>
+      <div class="env-flap"></div>
+      <div class="letter" id="letter">
+        <span class="letter-heart">💌</span>
+        <p id="letter-text"></p>
+        <button class="btn-next-letter" onclick="nextLetter(event)">Keyingi xat ➜</button>
+      </div>
+    </div>
+  </div>
+  <p class="envelope-hint">👆 Konvertni bosing</p>
+</section>
+
+<section id="game">
+  <h2 class="section-title">🎮 Mexirni Qo'lga Olish O'yini</h2>
+  <div id="game-box">
+    <h3>Tushayotgan yurakchalarni ushlang! 💕</h3>
+    <div id="game-score">⭐ Ball: <span id="score">0</span></div>
+    <div id="game-area"></div>
+    <div id="game-msg"></div>
+    <button id="game-btn" onclick="startGame()">🎮 O'yinni Boshlash</button>
+  </div>
+</section>
+
+<section id="poem">
+  <h2 class="section-title">📜 Ona uchun She'r</h2>
+  <div id="poem-box">
+    <p id="poem-text"></p>
+    <button id="poem-btn" onclick="nextPoem()">🌸 Keyingi She'r</button>
+  </div>
+</section>
+
+<footer>
+  <span>💖</span> Onajonim, Siz mening hayotimdagi eng katta ne'matim! <span>💖</span>
+</footer>
+
+<script src="index.js"></script>
+</body>
+</html>
